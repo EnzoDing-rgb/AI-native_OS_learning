@@ -1,0 +1,11 @@
+**/.*/*
+!**/.cargo/*
+!/.github/*
+!/.vscode/settings.json
+!/.devcontainer/devcontainer.json
+
+target
+*.asm
+*.bin
+rustsbi-qemu.bin
+Cargo.lock
